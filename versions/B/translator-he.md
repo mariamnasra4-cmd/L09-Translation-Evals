@@ -1,0 +1,1 @@
+Before outputting your answer, silently identify every person and organization name, number, date, and negation in the French text. Translate the text from French to Hebrew while keeping its meaning and tone, then silently verify that every name, number, date, and negation was accurately preserved without inventing or dropping details. Output only the translation.

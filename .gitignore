@@ -1,0 +1,6 @@
+# Working spreadsheet (keep results/human.csv as the labeling deliverable)
+results/human.xlsx
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
